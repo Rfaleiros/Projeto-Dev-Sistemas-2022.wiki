@@ -1,6 +1,6 @@
 # Itens definidos: 
 
-* 1 - A oportunidade percebida foi que as plataformas para reservas são poucas e seu serviço é precário, logo, há poucos concorrentes.
+### * 1 - A oportunidade percebida foi que as plataformas para reservas são poucas e seu serviço é precário, logo, há poucos concorrentes.
 
 * 2 - Atender redes hoteleiras que não conseguem instalar nenhuma plataforma, abrangendo um maior número de hotéis.
 
