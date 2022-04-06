@@ -1,3 +1,5 @@
-![](https://user-images.githubusercontent.com/28113804/161867319-19c0b458-511f-4762-a68f-85825de5b459.png)
+
+![image](https://user-images.githubusercontent.com/28113804/161871089-3be49f73-e6de-45e8-80a4-9d09e9eb69b2.png)
+
 
 Diagrama de Classes de Domínio - Software de Reserva de Hotel
